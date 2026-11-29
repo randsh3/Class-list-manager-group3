@@ -17,6 +17,9 @@ def remove_duplicates(names):
             unique_names.append(name)
     return unique_names
 
+#written by: Jori (task 4)
+def
+
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
