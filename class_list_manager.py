@@ -18,7 +18,11 @@ def remove_duplicates(names):
     return unique_names
 
 #written by: Jori (task 4)
-def
+def to_upper(names):
+    upper_names = []
+    for name in names:
+        upper_names.append(name.upper())
+    return upper_names
 
 def main():
     print("Welcome to the Class List Manager!")
