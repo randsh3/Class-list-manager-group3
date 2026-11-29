@@ -9,12 +9,19 @@ def search_name(names, name):
         if student.lower() == name.lower():
             return True
     return False
-
+#Written by: Retaj (task 8)
+def remove_duplicates(names):
+    unique_names = []
+    for name in names:
+        if name not in unique_names:
+            unique_names.append(name)
+    return unique_names
 
 def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Is Noura in the list?", search_name(names, "Noura"))
+    print(“Unique names:”, remove_duplicates(names))
     # Each student calls her function here, for example:
     # print("Number of names:", count_names(names))
 
