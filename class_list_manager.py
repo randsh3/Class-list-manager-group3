@@ -25,7 +25,7 @@ def remove_duplicates(names):
 
 
 # Written by: Leena Alrasheed (Task 5)
-# Finds all names that start with a given letter
+# Finds all names that start with a given letter. Accepts both uppercase and lowercase letters.
 def names_starting_with(names, letter):
     matching_names = []
     for name in names:
