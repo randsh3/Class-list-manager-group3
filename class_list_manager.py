@@ -16,7 +16,15 @@ def remove_duplicates(names):
         if name not in unique_names:
             unique_names.append(name)
     return unique_names
-
+    
+# Written by: Leena (task 5)
+def names_starting_with(names, letter):
+    matching_names = []
+    for name in names:
+        if name.startswith(letter):
+            matching_names.append(name)
+    return matching_names
+    
 #written by: Jori (task 4)
 def to_upper(names):
     upper_names = []
@@ -28,8 +36,8 @@ def main():
     print("Welcome to the Class List Manager!")
     print("Class list:", names)
     print("Is Noura in the list?", search_name(names, "Noura"))
-    print(“Unique names:”, remove_duplicates(names))
-    # Each student calls her function here, for example:
-    # print("Number of names:", count_names(names))
+    print("Unique names:", remove_duplicates(names))
+    print("Uppercase names:", to_upper(names))
+    print("Names starting with L:", names_starting_with(names, "L"))
 
 main()
